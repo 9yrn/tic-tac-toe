@@ -2,13 +2,19 @@
 <html lang="en">
 <head>
     <link rel="stylesheet" href="style.css">
+    <style> @import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap'); </style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>tic-tac-toe</title>
 </head>
 <body>
-    <div class="game-body">
+    <h1>Tic-Tac-Toe</h1>
+    <div class="start-controls">
         <button id="start">Start</button>
+    </div>
+    <div class="game-body" hidden>
+        <button id="back">Back</button>
+        <button id="restart">Restart</button>
         <div class="game-updates"></div>
         <div class="game-container"></div>
     </div>
