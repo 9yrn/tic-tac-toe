@@ -1,29 +1,42 @@
-# Tic-Tac-Toe
+**Tic-Tac-Toe** is a classic, distraction-free game built entirely with vanilla JavaScript. Designed with a clean interface, it allows two players to compete against each other locally without the bloat of a heavy framework.
 
-A browser-based, two-player Tic-Tac-Toe game built with vanilla HTML, CSS, and JavaScript. No frameworks, no build step — just open the file and play.
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
-## Files
+## ✨ Features
 
-- `index.html` — page structure and layout
-- `style.css` — dark, retro-glow styling using the "Pixelify Sans" font
-- `back.js` — all game logic (board state, turn handling, win/draw detection, UI wiring)
+- **Classic Gameplay:** A simple and intuitive 3x3 grid for the classic Tic-Tac-Toe experience.
+- **Two Players:** Play locally with a friend as Player One (X) and Player Two (O).
+- **Win & Draw Detection:** Automatically checks for win conditions across rows, columns, and diagonals, as well as detecting draws.
+- **Game Controls:** Seamlessly start a new game, restart an ongoing match, or go back to the main menu at any time.
+- **Dynamic Interface:** The board and game updates are generated dynamically using JavaScript for a smooth, responsive experience.
 
-## How to Run
+## 🛠 Tech Stack
 
-Open `index.html` directly in any modern browser. No server or dependencies required.
+- **Vanilla JavaScript (ES6+):** Core application logic, DOM manipulation, state management, and game rules.
+- **HTML5:** Semantic structure for the game interface.
+- **CSS3:** Styling and layout for a clean, user-friendly design.
 
-## How to Play
+## 🚀 Getting Started
 
-1. Click **Start** on the landing screen.
-2. Players take turns clicking tiles — Player One is `X`, Player Two is `O`.
-3. The game announces a winner as soon as three matching tokens line up (row, column, or diagonal), or announces a draw if the board fills up with no winner.
-4. **Restart** clears the board and starts a new round without leaving the game screen.
-5. **Back** resets the board and returns to the start screen.
+If you want to run **Tic-Tac-Toe** locally on your machine, follow these steps:
 
-## Implementation Notes
+### Prerequisites
+All you need is a modern web browser. No Node.js or complex build tools are required!
 
-- The board is modeled as a 3x3 array inside a `Gameboard()` factory function, with each cell paired to a corresponding `<div>` tile via `data-row` / `data-column` attributes.
-- `gameControl()` owns match state: current player, game-over flag, and win/draw checks (all eight lines checked explicitly rather than via a loop).
-- Player names are currently hardcoded to "Player One" / "Player Two" — the `gameControl(playerOne, playerTwo)` signature already supports custom names, but no UI collects them yet.
+### Installation
 
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/your-username/tic-tac-toe.git
+   cd tic-tac-toe
+   ```
 
+2. **Run the game:**
+   Simply open the `index.html` file in your preferred web browser.
+
+   ```bash
+   open index.html
+   ```
+   *(On macOS, `open index.html` will launch it in your default browser. On Windows, use `start index.html`, or just double-click the file in your file explorer.)*
